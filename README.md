@@ -9,9 +9,8 @@
 ---
 
 ## 🔗 Quick Links
-* **🚀 Live Mobile Web Prototype:** `[Paste your GitHub Pages URL here, e.g., https://<username>.github.io/<repo>/]`
-* **🎥 75-Second Demo Video:** `[Paste your Unlisted YouTube Demo Link here]`
-* **📊 Pitch Deck:** `[Paste your Google Slides / PDF Link here]`
+* **🚀 Live Mobile Web Prototype:https://ravishrshetty501-stack.github.io/haptic/
+* **📊 Pitch Deck:https://docs.google.com/presentation/d/1uUseiBGEOlRbMEAaeln3E73oTvHZGBXm/edit?usp=sharing&ouid=113002085110602241929&rtpof=true&sd=true
 
 *(Tip: Open the Live Prototype on your phone with headphones for full 3D left/right stereo sonar cues and Android haptic vibration.)*
 
